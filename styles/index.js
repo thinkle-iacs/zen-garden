@@ -502,6 +502,7 @@ const styles = [
   },
   {
     "skipped": false,
+    "highlight": true,
     "name": "Think About It",
     "path": "cornjuice14/style.css",
     "designer": "CJ Myerov",
@@ -513,6 +514,7 @@ const styles = [
     "skipped": false,
     "name": "Retro Space Garden",
     "path": "ismah2009/style.css",
+    "highlight": true,
     "designer": "Ismah Sengendo",
     "portfolio": "https://IACS-CS.github.io/web-design-portfolio-Ismah2009/",
     "url": "https://iacs-zen-garden.netlify.app/#ismah2009",
@@ -540,6 +542,7 @@ const styles = [
     "skipped": false,
     "name": "Star Battle",
     "path": "deanbean9000/style.css",
+    "highlight": true,
     "designer": "Ryan Dean",
     "portfolio": "https://IACS-CS.github.io/web-design-portfolio-deanbean9000/",
     "url": "https://iacs-zen-garden.netlify.app/#deanbean9000",
@@ -549,6 +552,7 @@ const styles = [
     "skipped": false,
     "name": "kellens domain",
     "path": "kellboss9/style.css",
+    "highlight": true,
     "designer": "kellen humphrey",
     "portfolio": "https://github.com/kellboss9",
     "url": "https://iacs-zen-garden.netlify.app/#kellboss9",
@@ -559,6 +563,7 @@ const styles = [
     "name": "Zen Coco",
     "path": "notground/style.css",
     "designer": "Sky P",
+    "highlight": true,
     "portfolio": "https://iacs-cs.github.io/web-design-portfolio-notground/",
     "url": "https://iacs-zen-garden.netlify.app/#notground",
     "fileName": "style.css"
@@ -577,6 +582,7 @@ const styles = [
     "name": "Holagraphic Space",
     "path": "my-name-username/style.css",
     "designer": "Kabir Patel",
+    "highlight": true,
     "portfolio": "https://IACS-CS.github.io/web-design-portfolio-My-Name-Username/",
     "url": "https://iacs-zen-garden.netlify.app/#my-name-username",
     "fileName": "style.css"
@@ -585,6 +591,7 @@ const styles = [
     "skipped": false,
     "name": "Halloween Horror Nites",
     "path": "ryut879/style.css",
+    "highlight": true,
     "designer": "Ryu Sabandith",
     "portfolio": "https://IACS-CS.github.io/web-design-portfolio-RyuT879/",
     "url": "https://iacs-zen-garden.netlify.app/#ryut879",
@@ -631,6 +638,7 @@ const styles = [
     "name": "Jordan Troughton and the awful, terrible, no good design.",
     "path": "c0gitoergosum-style2/style.css",
     "designer": "Jordan",
+    "highlight": true,
     "portfolio": "https://github.com/c0gitoergosum",
     "url": "https://iacs-zen-garden.netlify.app/#c0gitoergosum-style2",
     "fileName": "style2.css"
@@ -649,6 +657,7 @@ const styles = [
     "name": "Water",
     "path": "deanbean9000-style2/style.css",
     "designer": "Ryan Dean.",
+    "highlight": true,
     "portfolio": "https://IACS-CS.github.io/web-design-portfolio-deanbean9000/",
     "url": "https://iacs-zen-garden.netlify.app/#deanbean9000-style2",
     "fileName": "style2.css"
@@ -658,6 +667,7 @@ const styles = [
     "name": "Halloween",
     "path": "owenhiltz/style.css",
     "designer": "Owen Hiltz",
+    "highlight": true,
     "portfolio": "https://IACS-CS.github.io/web-design-portfolio-OwenHiltz/",
     "url": "https://iacs-zen-garden.netlify.app/#owenhiltz",
     "fileName": "style.css"
@@ -665,6 +675,7 @@ const styles = [
   {
     "skipped": false,
     "name": "Rainbow",
+    "highlight": true,
     "path": "notground-style2/style.css",
     "designer": "Sky P",
     "portfolio": "https://iacs-cs.github.io/web-design-portfolio-notground/",
