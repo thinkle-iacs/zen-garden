@@ -1,0 +1,145 @@
+/* Required for honors students */
+/********************************** 
+* Design by:  R. Mamet
+* Design name:  Celeste
+* 
+* License: GNU AGPL3
+* 
+* Acknowledgments/Sources:
+* - Celeste by EXOK Games
+* - 
+* -
+*/
+
+@font-face {
+  font-family: Renogare;
+  src: url("/styles/rmamet-style2/Renogare-Regular.otf");
+}
+
+body {
+  font-family: Renogare, sans-serif;
+  background-image: url(https://images.steamusercontent.com/ugc/17810864162366360252/F303BDAB7D63FBAAB03D3A2568A246B2D7DE3140/);
+  color: white;
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-attachment: fixed;
+  background-size: cover;
+  padding: auto;
+}
+
+@media (min-aspect-ratio: 10/8) {
+  .page-wrapper {
+    margin: auto;
+    max-width: 80vw;
+    width: 1000px;
+  }
+}
+
+h1 {
+  font-size: 64px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+h4 {
+  font-size: 20px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.67;
+  width: 650px;
+}
+
+ul {
+  list-style-type: "🍓";
+  text-align: left;
+}
+
+/* li {
+  list-style: none;
+  padding-left: 0;
+}
+
+li::before {
+  content: "";
+  margin-right: 8px;
+} */
+
+h3,
+h4 {
+  animation: wave 1.5s ease-in-out infinite;
+  width: fit-content;
+  transform-origin: center center;
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    transform: translateY(5px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+a {
+  color: #b3ebf2;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #b39eb5;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  text-decoration: underline;
+  outline: none;
+}
+
+.wrapper {
+  grid-auto-flow: column;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  padding: 0;
+  align-items: start;
+}
+
+.wrapper * {
+  width: fit-content;
+}
+
+.sidebar {
+  background-image: url(https://maddie480.ovh/celeste/graphics-dump-browser/Graphics/Atlases/Portraits/textbox/madeline.png);
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: 100% 100%;
+  box-sizing: border-box;
+  padding: 4em;
+}
+
+@media (min-width: 700px) {
+  .sidebar,
+  .wrapper {
+    width: auto;
+    display: grid;
+    gap: 0;
+    padding: 0;
+    align-items: start;
+  }
+
+  .wrapper {
+    margin: 4rem;
+  }
+}

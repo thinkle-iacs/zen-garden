@@ -699,6 +699,33 @@ const styles = [
     "portfolio": "https://IACS-CS.github.io/web-design-portfolio-jadenneves-mma/",
     "url": "https://iacs-zen-garden.netlify.app/#jadenneves-mma",
     "fileName": "style.css"
+  },
+  {
+    "skipped": false,
+    "name": "Cotton Candy Skies",
+    "path": "rmamet/style.css",
+    "designer": "R. Mamet",
+    "portfolio": "https://github.com/rmamet",
+    "url": "https://iacs-zen-garden.netlify.app/#rmamet",
+    "fileName": "style.css"
+  },
+  {
+    "skipped": false,
+    "name": "Celeste",
+    "path": "rmamet-style2/style.css",
+    "designer": "R. Mamet",
+    "portfolio": "https://github.com/rmamet",
+    "url": "https://iacs-zen-garden.netlify.app/#rmamet-style2",
+    "fileName": "style2.css"
+  },
+  {
+    "skipped": false,
+    "name": "Aviation",
+    "path": "rmamet-style3/style.css",
+    "designer": "R. Mamet",
+    "portfolio": "https://github.com/rmamet",
+    "url": "https://iacs-zen-garden.netlify.app/#rmamet-style3",
+    "fileName": "style3.css"
   }
 ];
 exports.styles = styles;
