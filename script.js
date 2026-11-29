@@ -20,7 +20,7 @@ class StyleSelector {
       <a href="#${this.id}" class="design-name">
         ${this.name}
       </a> by 
-      <a href=${this.portfolio || "#"}>
+      <a href="${this.portfolio || "#"}" target="_blank" rel="noopener noreferrer">
         ${this.designer}
       </a>
     `;
