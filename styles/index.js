@@ -731,7 +731,8 @@ const styles = [
     "name": "The Classroom",
     "path": "26-27-3mp4thyc0r3/style.css",
     "designer": "3mp4thyc0r3",
-    "fileName": "style.css"
+    "fileName": "style.css",
+    "highlight": true
   },
   {
     "name": "Vice News",
@@ -768,7 +769,8 @@ const styles = [
     "name": "pacman",
     "path": "26-27-carterbilawchuk-style2/style2.css",
     "designer": "carterbilawchuk",
-    "fileName": "style2.css"
+    "fileName": "style2.css",
+    "highlight": true
   },
   {
     "name": "Underwater",
@@ -873,13 +875,15 @@ const styles = [
     "name": "Kites",
     "path": "26-27-scrafts23/style.css",
     "designer": "scrafts23",
-    "fileName": "style.css"
+    "fileName": "style.css",
+    "highlight": true
   },
   {
     "name": "f1 themed",
     "path": "26-27-sricreate67/style.css",
     "designer": "sricreate67",
-    "fileName": "style.css"
+    "fileName": "style.css",
+    "highlight": true
   },
   {
     "name": "Paradise",
