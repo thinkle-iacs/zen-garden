@@ -1,0 +1,156 @@
+/**********************************
+ * Design by: CoderChouinard
+ * Design name: Sweet Ride
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: All Rights Reserved
+ * Acknowledgments/Sources: [AI: Copilot SDK in VS Code, 2026-12-09. Asked how to use Road.png as the page background and move Car.png as the page scrolls, then how to resize the car. Help received: explained the background/scroll-animation layers, added a CSS scroll-driven car animation, and explained how width and aspect-ratio control car size. Student changes/checks: made the page wrapper transparent; preview pending.]
+ **********************************/
+
+/* Starter CSS: replace these choices with your own design. */
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Racing+Sans+One&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+.page-wrapper {
+  max-width: 60rem;
+  margin: auto;
+  padding: 1rem;
+  background: transparent;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+a {
+  color: #174c82;
+}
+
+a:focus-visible {
+  outline: 3px solid #b54708;
+  outline-offset: 3px;
+}
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code. */
+body {
+  margin: 0;
+  background-image: url("assets/images/Road.png");
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  line-height: 1.6;
+}
+
+
+.page-wrapper header {
+  position: absolute;
+  top: 20px;
+  left: 10%;
+  font-family: "Racing Sans One", cursive;
+  font-size: 25px;
+  color: #ff9838;
+  text-shadow: 2px 2px 4px #000000;
+  font-size: 32px;
+}
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code. */
+
+.page-wrapper h2,
+.page-wrapper h3 {
+  font-family: "Racing Sans One", cursive;
+  font-size: 28px;
+  text-shadow: 2px 2px 4px #000000;
+  color: #ff9838;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.page-wrapper {
+  margin-top: 600px;
+  color: #ffbf83;
+  font-family: Bungee, sans-serif;
+  font-size: 17px;
+  isolation: isolate;
+  font-weight: 2000;
+  text-shadow: 2px 2px 4px #000000;
+  max-width: 750px;
+  float: left;
+}
+
+.page-wrapper::before {
+  content: "";
+  position: fixed;
+  top: 5vh;
+  right: 25%;
+  width: 200px;
+  aspect-ratio: 2 / 3;
+  background: url("assets/images/Car.png") center / contain no-repeat;
+  pointer-events: none;
+  z-index: -1;
+  animation: drive-down auto linear both;
+  animation-timeline: scroll(root block);
+}
+
+@keyframes drive-down {
+  from {
+    transform: translate(-50%, 0);
+  }
+
+  to {
+    transform: translate(-50%, 70vh);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-wrapper::before {
+    animation: none;
+  }
+}
+
+/* AI-generated code ends here */
+.sidebar {
+  position: fixed;
+  top: 3px;
+  right: 10px;
+  background-color: rgba(52, 47, 43, 0.9);
+  padding: 13px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: 3px;
+  font-size: 16px;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+@media (max-width: 1347px) {
+  .sidebar {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+    max-width: 500px;
+  }
+}
+
+.sidebar ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+a {
+  color: #FA5700;
+  font: none;
+  text-decoration: underline;
+}
+
+@media (max-width: 1054px) {
+  .sidebar {
+   Background-color: transparent;
+  }
+}
+/* Design the layout and all three sidebar menus yourself. */

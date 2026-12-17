@@ -10,28 +10,32 @@ class StyleSelector {
     this.path = `styles/${style.path}`;
     this.designer = style.designer;
     this.portfolio = style.portfolio;
+    this.portfolioSource = style.portfolioSource;
     this.highlight = style.highlight;
     this.buildElement();
   }
 
   buildElement() {
     this.li = document.createElement("li");
-    this.li.innerHTML = `
-      <a href="#${this.id}" class="design-name">
-        ${this.name}
-      </a> by 
-      <a href="${this.portfolio || "#"}" target="_blank" rel="noopener noreferrer">
-        ${this.designer}
-      </a>
-    `;
-    this.setupHandler();
-  }
+    const designLink = document.createElement("a");
+    designLink.href = `#${this.id}`;
+    designLink.className = "design-name";
+    designLink.textContent = this.name;
+    designLink.addEventListener("click", () => this.applyStyle());
+    this.li.append(designLink, " by ");
 
-  setupHandler() {
-    let styleLink = this.li.querySelector("a.design-name");
-    styleLink.addEventListener("click", (event) => {
-      this.applyStyle();
-    });
+    if (/^https?:\/\//i.test(this.portfolio)) {
+      const authorLink = document.createElement("a");
+      authorLink.href = this.portfolio;
+      authorLink.target = "_blank";
+      authorLink.rel = "noopener noreferrer";
+      authorLink.textContent = this.portfolioSource
+        ? `${this.designer} (portfolio source)`
+        : this.designer;
+      this.li.append(authorLink);
+    } else {
+      this.li.append(this.designer);
+    }
   }
 
   applyStyle() {
@@ -92,36 +96,23 @@ function updateSelections(includeAll = false, startWith = null) {
 }
 
 function applyStyleForHash() {
-  let selected = location.hash.slice(1);
-  if (selected == "all") {
-    return
+  const selected = location.hash.slice(1);
+  if (selected === "all") {
+    updateSelections(true);
+    return;
   }
-  // Reset the selector cache to avoid duplicates when navigating between designs
-  // Without this, each hash change would push another copy of every style
-  // into allSelectors, leading to duplicated entries in "view all".
-  allSelectors = [];
-  let closestMatch = null;
-  let foundHash = false;
-  for (let style of styles) {
-    let selector = new StyleSelector(style);
-    allSelectors.push(selector);
-    if (selected == selector.id) {
-      selector.applyStyle();
-      foundHash = true;
-    }
-    if (!closestMatch && selector.id.includes(selected)) {
-      closestMatch = selector;
-    }
-  }
-  if (!foundHash && closestMatch) {
-    closestMatch.applyStyle();
+  const selector = allSelectors.find((style) => style.id === selected)
+    || allSelectors.find((style) => style.id.includes(selected));
+  if (selector) {
+    selector.applyStyle();
+  } else {
+    updateSelections();
   }
 }
 
 function setupInitialList() {
+  allSelectors = styles.map((style) => new StyleSelector(style));
   applyStyleForHash();
-
-  updateSelections();
 
   document.querySelector(".next a").addEventListener("click", function (event) {
     // Keep URL hash synced to the chosen design, not "#next"

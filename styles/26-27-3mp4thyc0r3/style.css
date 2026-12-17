@@ -1,0 +1,399 @@
+/**********************************
+ * Design by: [3mp4thy_C0r3]
+ * Design name: [The Classroom]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources: [images, fonts, borrowed code,]
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+
+@import url('https://fonts.googleapis.com/css2?family=Fascinate+Inline&family=Hammersmith+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Walter+Turncoat&display=swap');
+
+body {
+  background-image: url(Images/Classroom.png);
+  background-position: top left;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-size: 1000px;
+}
+
+.page-wrapper {
+  height: 275px;
+  overflow: scroll;
+  margin-top: 100px;
+  scroll-timeline: --scrolling;
+}
+
+.intro {
+  a {
+    color: #fff9b2;
+  }
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(18, 77, 0);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+}
+
+.explanation {
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(18, 77, 0);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+}
+
+.participation {
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(18, 77, 0);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+}
+
+.requirements {
+  li {
+    background-color: rgb(18, 77, 0);
+    color: white;
+    margin-left: 40px;
+    max-width: 470px;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  a {
+    color: #fff9b2;
+  }
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(18, 77, 0);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+}
+
+p {
+  margin-left: 40px;
+  max-width: 500px;
+  color: white;
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(18, 77, 0);
+}
+
+h1 {
+  font-size: 50px;
+  position: absolute;
+  top: -35px;
+  left: 250px;
+  color: rgb(120, 17, 17);
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  padding-left: 350px;
+  position: absolute;
+  top: 35px;
+  color: rgb(120, 17, 17);
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h4 {
+  color: white;
+  font-family: "Walter Turncoat", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(18, 77, 0);
+  margin-left: 55px;
+  max-width: 484px;
+  margin-bottom: -5px;
+}
+
+.design-selection {
+  position: absolute;
+  top: 86px;
+  left: 750px;
+  max-width: 225px;
+  max-height: 390px;
+  overflow: scroll;
+  z-index: 5;
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgba(200, 106, 51, 0.45);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+
+  li {
+    background-color: rgba(200, 106, 51, 0.45);
+    color: white;
+    margin-left: 40px;
+    max-width: 470px;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  a {
+    color: #fef597;
+  }
+}
+
+.design-archives {
+  position: absolute;
+  top: -10px;
+  left: 750px;
+  z-index: 6;
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: -10px;
+    margin-left: 65px;
+  }
+
+  li {
+    color: white;
+    margin-left: 40px;
+    max-width: 470px;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  a {
+    color: #fff589;
+  }
+}
+
+.zen-resources {
+  position: absolute;
+  top: 460px;
+  left: 10px;
+  z-index: 6;
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    top: 180px;
+  }
+
+  ul {
+    display: flex;
+    list-style-type: none;
+  }
+
+  li {
+    color: white;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    padding-bottom: 40px;
+    max-width: 95px;
+    padding-right: 145px;
+  }
+
+  li:nth-child(4) {
+    position: absolute;
+    top: 85px;
+    left: 155px;
+    max-width: 95px;
+  }
+
+  li:nth-child(5) {
+    position: absolute;
+    top: 85px;
+    left: 404px;
+    max-width: 95px;
+  }
+
+  li:nth-child(6) {
+    position: absolute;
+    top: 85px;
+    left: 675px;
+    width: 95px;
+  }
+
+  a {
+    color: #fef597;
+  }
+}
+
+/*Images below*/
+
+body::before {
+  background-image: url(Images/Teacher.png);
+  content: "";
+  display: block;
+  position: absolute;
+  left: 675px;
+  top: 100px;
+  width: 150px;
+  height: 400px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+header::before {
+  background-image: url(Images/Teacher_Arm.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  position: absolute;
+  left: 580px;
+  top: 65px;
+  width: 150px;
+  height: 200px;
+  transform-origin: 120px 140px;
+  animation-name: wave;
+  animation-timeline: --scrolling;
+  animation-timing-function: linear;
+  z-index: -2;
+}
+
+@keyframes wave {
+  0% {
+    rotate: 0deg;
+  }
+
+  100% {
+    rotate: -90deg;
+  }
+}
+
+.preamble::before {
+  background-image: url(Images/purple.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 317px;
+  position: absolute;
+  top: 360px;
+  left: 130px;
+}
+
+.preamble::after {
+  background-image: url(Images/green.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 420px;
+  height: 300px;
+  position: absolute;
+  top: 388px;
+  left: -95px;
+}
+
+.explanation::before {
+  background-image: url(Images/yellow.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 317px;
+  position: absolute;
+  top: 360px;
+  left: 370px;
+}
+
+.explanation::after {
+  background-image: url(Images/blue.png);
+  content: "";
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 425px;
+  left: 525px;
+  overflow: hidden;
+}
+
+.participation::before {
+  background-image: url(Images/orange.png);
+  content: "";
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 425px;
+  left: 255px;
+}
+
+.participation::after {
+  background-image: url(Images/red.png);
+  content: "";
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 425px;
+  left: 0px;
+  overflow: hidden;
+}
+
+.requirements::after {
+  background-image: url(Images/bookshelf.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 278px;
+  height: 400px;
+  position: absolute;
+  top: 80px;
+  left: 715px;
+  z-index: -3;
+}
+
+/* Design the layout and all three sidebar menus yourself. */

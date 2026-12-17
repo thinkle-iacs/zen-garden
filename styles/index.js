@@ -726,6 +726,196 @@ const styles = [
     "portfolio": "https://github.com/rmamet",
     "url": "https://iacs-zen-garden.netlify.app/#rmamet-style3",
     "fileName": "style3.css"
+  },
+  {
+    "name": "The Classroom",
+    "path": "26-27-3mp4thyc0r3/style.css",
+    "designer": "3mp4thyc0r3",
+    "fileName": "style.css"
+  },
+  {
+    "name": "Vice News",
+    "path": "26-27-adamtiacs/style.css",
+    "designer": "adamtiacs",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-adamtiacs",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Vice Architech",
+    "path": "26-27-adamtiacs-style2/style2.css",
+    "designer": "adamtiacs",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-adamtiacs",
+    "fileName": "style2.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Minimalistic Vice",
+    "path": "26-27-adamtiacs-style3/style3.css",
+    "designer": "adamtiacs",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-adamtiacs",
+    "fileName": "style3.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Zen Garden",
+    "path": "26-27-bootywarriorfrm978/style.css",
+    "designer": "bootywarriorfrm978",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-bootywarriorfrm978",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Underwater",
+    "path": "26-27-carterbilawchuk/style.css",
+    "designer": "carterbilawchuk",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-carterbilawchuk",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "pacman",
+    "path": "26-27-carterbilawchuk-style2/style2.css",
+    "designer": "carterbilawchuk",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-carterbilawchuk",
+    "fileName": "style2.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Underwater",
+    "path": "26-27-carterbilawchuk-style3/style3.css",
+    "designer": "carterbilawchuk",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-carterbilawchuk",
+    "fileName": "style3.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "dashing design",
+    "path": "26-27-cereal3000/style.css",
+    "designer": "cereal3000",
+    "fileName": "style.css"
+  },
+  {
+    "name": "⇅⇅⇅⇅",
+    "path": "26-27-cereal3000-style2/style2.css",
+    "designer": "cereal3000",
+    "fileName": "style2.css"
+  },
+  {
+    "name": "Zen Garden, Design 3",
+    "path": "26-27-cereal3000-style3/style3.css",
+    "designer": "cereal3000",
+    "fileName": "style3.css"
+  },
+  {
+    "name": "Floating the Boat",
+    "path": "26-27-coderchouinard/style.css",
+    "designer": "coderchouinard",
+    "fileName": "style.css"
+  },
+  {
+    "name": "Is That in Reverse?",
+    "path": "26-27-coderchouinard-style2/style2.css",
+    "designer": "coderchouinard",
+    "fileName": "style2.css"
+  },
+  {
+    "name": "Sweet Ride",
+    "path": "26-27-coderchouinard-style3/style3.css",
+    "designer": "coderchouinard",
+    "fileName": "style3.css"
+  },
+  {
+    "name": "Zen Garden",
+    "path": "26-27-hb-iacs/style.css",
+    "designer": "hb-iacs",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-hb-iacs",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Snake Friends",
+    "path": "26-27-irl-lizardperson/style.css",
+    "designer": "irl-lizardperson",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-irl-lizardperson",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Newmoon Island",
+    "path": "26-27-j0sh-iacs-afk/style.css",
+    "designer": "j0sh-iacs-afk",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-j0sh-iacs-afk",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Zen Garden",
+    "path": "26-27-jakobyfrancisco-alt/style.css",
+    "designer": "jakobyfrancisco-alt",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-jakobyfrancisco-alt",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Rainbow Wires",
+    "path": "26-27-lexi2595/style.css",
+    "designer": "lexi2595",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-lexi2595",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "The Classroom",
+    "path": "26-27-mustangfan0101/style.css",
+    "designer": "mustangfan0101",
+    "fileName": "style.css"
+  },
+  {
+    "name": "Zen Garden",
+    "path": "26-27-paulstrain-a11y/style.css",
+    "designer": "paulstrain-a11y",
+    "fileName": "style.css"
+  },
+  {
+    "name": "Zen Garden",
+    "path": "26-27-pintoxtrades/style.css",
+    "designer": "pintoxtrades",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-pintoxtrades",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Zen Garden",
+    "path": "26-27-pixel-infinitum22/style.css",
+    "designer": "pixel-infinitum22",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-pixel-infinitum22",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Kites",
+    "path": "26-27-scrafts23/style.css",
+    "designer": "scrafts23",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-scrafts23",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "f1 themed",
+    "path": "26-27-sricreate67/style.css",
+    "designer": "sricreate67",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-sricreate67",
+    "fileName": "style.css",
+    "portfolioSource": true
+  },
+  {
+    "name": "Paradise",
+    "path": "26-27-zeynathegoat/style.css",
+    "designer": "zeynathegoat",
+    "portfolio": "https://github.com/IACS-26-27/web-design-1-portfolio-zeynathegoat",
+    "fileName": "style.css",
+    "portfolioSource": true
   }
 ];
-exports.styles = styles;
+if (typeof exports !== "undefined") exports.styles = styles;

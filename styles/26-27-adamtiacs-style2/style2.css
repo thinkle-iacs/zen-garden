@@ -1,0 +1,409 @@
+/*
+ * Design by: adamtiacs
+ */
+/**********************************
+ * Design by: [your GitHub username]
+ * Design name: [Vice Architech]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources:
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to put the IACS CSS Zen
+ *   Garden title large and left, keep the GTA 6 background to the top area,
+ *   and arrange information left to right below it. Help: added a header
+ *   image and responsive grid layout. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked for a colored box around
+ *   each information part, including Requirements, with colors that fit
+ *   the typography. Help: added pale lavender panels, purple borders, and
+ *   dark-purple text. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to make each information
+ *   box a different color, use square corners, and change rem values to px.
+ *   Help: applied a distinct readable color to each box and converted all
+ *   rem measurements in this stylesheet to pixel equivalents.
+ *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to use the previous
+ *   pink/purple color for the box outlines. Help: changed the outline to
+ *   the existing accent purple. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked for the box colors to
+ *   better match the typography. Help: replaced the mixed hues with a
+ *   coordinated pink, coral, and lavender palette. Preview verification
+ *   pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked for animation on the
+ *   header picture and its title text. Help: added a brief background pan
+ *   and title entrance, with reduced-motion support. Preview verification
+ *   pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to remove the information
+ *   box outlines. Help: removed the border while keeping square corners.
+ *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to use Poppins from
+ *   Google Fonts. Help: applied Poppins site-wide with a sans-serif
+ *   fallback. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked for links to highlight
+ *   their box in GTA 6 pink/purple on hover. Help: added a card highlight
+ *   for hovered and keyboard-focused links. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Clarified that only the link
+ *   should highlight. Help: moved the pink-purple hover/focus highlight
+ *   from the card to the link itself. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to set the article and
+ *   menu headings, including Honors requirements, to #B81D72. Help:
+ *   applied that pink to those headings. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. Asked to center the headings
+ *   at mobile width. Help: centered the hero content and all heading text
+ *   in the mobile breakpoint. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-10. Asked to create the medium-width
+ *   and wide-screen rules for this stylesheet. Help: added expanded medium
+ *   spacing and a 12-column wide layout for the article sections. Verification
+ *   pending in the browser at 768px and 1440px.
+ * - AI: Copilot SDK in VS Code, 2026-12-10. Asked what the selectors and Grid
+ *   terms in the new responsive rules mean. Help: explained child selectors,
+ *   media queries, grid tracks, minmax(), fr units, and grid-column placement.
+ *   Student visual verification is still pending.
+ * - Font: Poppins, Google Fonts (https://fonts.google.com/specimen/Poppins),
+ *   SIL Open Font License 1.1.
+ **********************************/
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Make it Poppins font Google Font." */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+/* AI-generated code ends here */
+
+/* Starter CSS: replace these choices with your own design. */
+* { box-sizing: border-box; }
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Make it Poppins font Google Font." */
+body {
+  margin: 0;
+  background: #e7efe7;
+  color: #20242a;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+/* AI-generated code ends here */
+.page-wrapper { max-width: 960px; margin: auto; padding: 16px; background: #fff; }
+h1, h2, h3, h4 { line-height: 1.2; }
+a { color: #174c82; }
+a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
+/* Design the layout and all three sidebar menus yourself. */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompts: "Put the IACS CSS Zen Garden text big on the left, keep
+   the GTA 6 background around the top area only, then put the information
+   below it flowing left to right"; "Change rem values to pixels." */
+.page-wrapper {
+  display: grid;
+  gap: 24px;
+}
+
+.page-wrapper > header {
+  min-height: 384px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(20, 10, 30, 0.65), transparent),
+    url("images/Vice_City_Image.png") center / cover;
+}
+
+.page-wrapper > header h1 {
+  max-width: 12ch;
+  font-size: clamp(48px, 8vw, 96px);
+  text-align: left;
+}
+
+.page-wrapper > header h2 {
+  text-align: left;
+}
+
+.intro,
+.main.supporting,
+.sidebar .wrapper {
+  display: grid;
+  gap: 16px;
+}
+
+.intro > *,
+.main.supporting > *,
+.sidebar .wrapper > * {
+  padding: 16px;
+}
+
+@media (min-width: 768px) {
+  .intro {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .main.supporting,
+  .sidebar .wrapper {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompts: "Put a colored box around each information part,
+   including Requirements, with colors that fit the typography"; "Make
+   them all different colored and not curved"; "Use the previous
+   pink/purple color for the box outlines"; "Make the box colors better
+   match the typography"; "Remove the box outline." */
+.intro > *,
+.main.supporting > *,
+.sidebar .wrapper > * {
+  color: #281629;
+}
+
+#zen-summary {
+  background: #ffd2c6;
+}
+
+#zen-preamble {
+  background: #f5c2d7;
+}
+
+#zen-explanation {
+  background: #e3c9ef;
+}
+
+#zen-participation {
+  background: #efc3e4;
+}
+
+#zen-requirements {
+  background: #ffceb0;
+}
+
+#design-selection {
+  background: #e9bedf;
+}
+
+#design-archives {
+  background: #d9c9ee;
+}
+
+#zen-resources {
+  background: #f7c4c0;
+}
+
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Set The Road to Enlightenment, So What is This About?,
+   Rules of the Garden, Requirements, Honors requirements, Select a Design,
+   Archives, and Resources to #B81D72." */
+.intro h3,
+.main.supporting h3,
+.sidebar .wrapper h3,
+#zen-requirements h4 {
+  color: #B81D72;
+}
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Only the link should highlight pink/purple on hover." */
+.intro a,
+.main.supporting a,
+.sidebar .wrapper a {
+  color: #6b247f;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.intro a:hover,
+.main.supporting a:hover,
+.sidebar .wrapper a:hover,
+.intro a:focus-visible,
+.main.supporting a:focus-visible,
+.sidebar .wrapper a:focus-visible {
+  color: #fff;
+  background-color: #9d43d2;
+  cursor: pointer;
+}
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Add animation or transition to the picture and headers
+   inside the picture." */
+.page-wrapper > header {
+  animation: hero-image-pan 1.2s ease-out both;
+}
+
+.page-wrapper > header h1,
+.page-wrapper > header h2 {
+  animation: hero-heading-enter 700ms ease-out both;
+}
+
+.page-wrapper > header h2 {
+  animation-delay: 150ms;
+}
+
+@keyframes hero-image-pan {
+  from {
+    background-position: 0 0, center 56%;
+  }
+  to {
+    background-position: 0 0, center center;
+  }
+}
+
+@keyframes hero-heading-enter {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-wrapper > header,
+  .page-wrapper > header h1,
+  .page-wrapper > header h2 {
+    animation: none;
+  }
+
+  .intro a,
+  .main.supporting a,
+  .sidebar .wrapper a {
+    transition: none;
+  }
+}
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "For style2.css mobile screen rules, center the headers." */
+/* BEGIN MOBILE RULES */
+@media only screen and (max-width: 767px) {
+  .page-wrapper > header {
+    align-items: center;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .page-wrapper > header h1,
+  .page-wrapper > header h2 {
+    text-align: center;
+  }
+}
+/* AI-generated code ends here */
+
+/* BEGIN MEDIUM WIDTH RULES */
+@media only screen and (min-width: 768px) and (max-width: 1399px) {
+  /* AI-generated code starts here — tool: Copilot SDK in VS Code
+     Student prompt: "Create the medium width rules for style2.css." */
+  .page-wrapper {
+    max-width: 1120px;
+    padding: 24px;
+  }
+
+  .page-wrapper > header {
+    min-height: 432px;
+    padding: 40px;
+  }
+
+  .page-wrapper > header h1 {
+    font-size: clamp(64px, 8vw, 88px);
+  }
+
+  .intro,
+  .main.supporting,
+  .sidebar .wrapper {
+    gap: 20px;
+  }
+
+  .intro h3,
+  .main.supporting h3,
+  .sidebar .wrapper h3,
+  #zen-requirements h4 {
+    text-align: left;
+  }
+
+  .intro > *,
+  .main.supporting > *,
+  .sidebar .wrapper > * {
+    padding: 24px;
+  }
+
+  .sidebar .wrapper {
+    align-items: stretch;
+  }
+
+  .sidebar ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  /* AI-generated code ends here */
+}
+
+/* BEGIN WIDE SCREEN RULES */
+@media only screen and (min-width: 1400px) {
+  /* AI-generated code starts here — tool: Copilot SDK in VS Code
+     Student prompt: "Create the wide screen rules for style2.css." */
+  .page-wrapper {
+    max-width: 1400px;
+    padding: 32px;
+  }
+
+  .page-wrapper > header {
+    min-height: 520px;
+    padding: 56px;
+  }
+
+  .page-wrapper > header h1 {
+    max-width: 10ch;
+    font-size: 96px;
+  }
+
+  .intro,
+  .main.supporting,
+  .sidebar .wrapper {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  #zen-summary {
+    grid-column: 1 / span 5;
+  }
+
+  #zen-preamble {
+    grid-column: 6 / -1;
+  }
+
+  #zen-explanation {
+    grid-column: 1 / span 5;
+  }
+
+  #zen-participation {
+    grid-column: 6 / span 3;
+  }
+
+  #zen-requirements {
+    grid-column: 9 / -1;
+  }
+
+  #design-selection {
+    grid-column: 1 / span 4;
+  }
+
+  #design-archives {
+    grid-column: 5 / span 4;
+  }
+
+  #zen-resources {
+    grid-column: 9 / -1;
+  }
+
+  .intro > *,
+  .main.supporting > *,
+  .sidebar .wrapper > * {
+    padding: 32px;
+  }
+
+  .sidebar ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  /* AI-generated code ends here */
+}

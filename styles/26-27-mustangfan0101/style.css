@@ -1,0 +1,27 @@
+/**********************************
+ * Design by: [mustang]
+ * Design name: [The Classroom]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources:
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Request: use ocean.avif as the background
+ *   and check the CSS. Help: corrected the body's background declaration.
+ *   Student visual verification is pending. Add the image source/license here.
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+* { box-sizing: border-box; }
+/* AI-assisted CSS starts here — tool: Copilot SDK in VS Code
+   Student prompt: "make ocean.avif the background picture and make sure the code is right too." */
+body {
+  margin: 0;
+  background: #edf0f2 url("ocean.avif") center / cover no-repeat;
+  color: #20242a;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+/* AI-assisted CSS ends here */
+.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
+h1, h2, h3, h4 { line-height: 1.2; }
+a { color: #174c82; }
+a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
+/* Design the layout and all three sidebar menus yourself. */

@@ -1,0 +1,78 @@
+/*
+ * Design by: hb-iacs
+ * Design name: Zen Garden
+ */
+/**********************************
+ * Design by: [your GitHub username]
+ * Design name: [your design name]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  background-color: rgb(143, 231, 255);
+  color: #20242a;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  position: relative;
+  height: 100%;
+  width: 100vw;
+  overflow-x: hidden;
+  border: 3px solid green;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background-image: URL("./Images/Screenshot_20261202_121658\ \(1\).png");
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  /*animation: BackgroundScroll 5s linear infinite;*/
+  z-index: -1;
+  background-attachment: fixed;
+}
+
+@keyframes BackgroundScroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.page-wrapper {
+  max-width: 60rem;
+  margin: auto;
+  padding: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+a {
+  color: #174c82;
+}
+
+a:focus-visible {
+  outline: 3px solid #b54708;
+  outline-offset: 3px;
+}
+
+/* Design the layout and all three sidebar menus yourself. */

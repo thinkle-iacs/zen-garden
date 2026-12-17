@@ -1,0 +1,263 @@
+/*
+ * Design by: adamtiacs
+ */
+/**********************************
+ * Design by: [your GitHub username]
+ * Design name: [Vice News]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources:
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Earlier help: left/right grid
+ *   layout and reduced grid gaps. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to even out column,
+ *   section, and inside-box spacing. Help: explicit grid placement and
+ *   consistent gaps, padding, and text spacing. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to center every heading.
+ *   Help: shared text-alignment rule. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to move the right-side
+ *   elements up and align their spacing. Help: placed sections in the
+ *   page grid. Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-02. Asked to restore the title
+ *   box's normal size. Help: aligned the box to the start of its grid row.
+ *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-03. Asked to move the left boxes
+ *   up by removing the large gap below the title. Help: changed the grid
+ *   rows so Requirements no longer determines the title row's height.
+ *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. Asked to make the boxes fit on
+ *   mobile; help: stacked the layout and reduced mobile spacing and type sizes.
+ *   Preview verification pending.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. Asked to adjust medium and wide
+ *   screen rules; help: retained two columns at medium width and expanded the
+ *   centered layout and spacing on wide screens. Preview verification pending.
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+* { box-sizing: border-box; }
+body { margin: 0; background: #edf0f2; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
+.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
+h1, h2, h3, h4 { line-height: 1.2; }
+a { color: #174c82; }
+a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
+/* Design the layout and all three sidebar menus yourself. */
+/* Idea is to create gta 6 page, first find background image, put the headers
+into light purple themed boxes possibly add an idea of all the text being in a scrollable box
+not sure yet though */
+
+#css-zen-garden {
+  background-image: url("/styles/26-27-adamtiacs/images/Vice_City_Image.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+h1 {
+  text-align: center;
+  font-size: 40px;
+  color: #ffb7ef;
+  font-weight: 900;
+}
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompts: Put the opening sections on the left and requirements
+   and menus on the right; make spacing even; center headings; move the
+   right-side elements up; keep the title box at its content height. */
+.page-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 24px;
+  background: transparent;
+  grid-template-areas:
+    "header requirements"
+    "intro sidebar"
+    "explanation sidebar"
+    "participation sidebar";
+}
+
+.page-wrapper > header {
+  grid-area: header;
+  align-self: start;
+}
+
+.page-wrapper > .intro {
+  display: grid;
+  gap: 24px;
+  grid-area: intro;
+}
+
+.page-wrapper > .main {
+  /* Removes main's box so its child sections can use the page grid. */
+  display: contents;
+}
+
+#zen-explanation {
+  grid-area: explanation;
+}
+
+#zen-participation {
+  grid-area: participation;
+}
+
+#zen-requirements {
+  grid-area: requirements;
+}
+
+.page-wrapper > .sidebar {
+  grid-area: sidebar;
+}
+
+.page-wrapper > .sidebar .wrapper {
+  display: grid;
+  gap: 24px;
+}
+
+.page-wrapper > header,
+#zen-summary,
+#zen-preamble,
+#zen-explanation,
+#zen-participation,
+#zen-requirements,
+#design-selection,
+#design-archives,
+#zen-resources {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 20px;
+  border: 2px solid #9d43d2;
+  border-radius: 12px;
+  background: rgba(243, 224, 255, 0.94);
+}
+
+.page-wrapper > header > *,
+#zen-summary > *,
+#zen-preamble > *,
+#zen-explanation > *,
+#zen-participation > *,
+#zen-requirements > *,
+#design-selection > *,
+#design-archives > *,
+#zen-resources > * {
+  margin: 0;
+}
+
+.page-wrapper ul {
+  margin: 0;
+}
+
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Move the boxes on the left up; there is a huge empty
+   space below the Beauty of CSS Design box." */
+.page-wrapper {
+  grid-template-areas:
+    "header ."
+    "intro requirements"
+    "explanation sidebar"
+    "participation sidebar";
+}
+/* AI-generated code ends here */
+
+h1,
+h2,
+h3,
+h4,
+p {
+  text-align: center;
+}
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "For style.css mobile screen rules, make the boxes fit,
+   condense them, and reduce the font size when needed." */
+@media only screen and (max-width: 767px) {
+  .page-wrapper {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "header"
+      "intro"
+      "requirements"
+      "explanation"
+      "participation"
+      "sidebar";
+    gap: 12px;
+    padding: 8px;
+  }
+
+  .page-wrapper > .intro,
+  .page-wrapper > .sidebar .wrapper {
+    gap: 12px;
+  }
+
+  .page-wrapper > header,
+  .page-wrapper > .intro > *,
+  .page-wrapper > .main > *,
+  .page-wrapper > .sidebar .wrapper > * {
+    min-width: 0;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  body { font-size: 15px; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 21px; }
+  h3 { font-size: 18px; }
+  h4 { font-size: 16px; }
+}
+/* AI-generated code ends here */
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Adjust the medium width rules and wide screen rules."
+   Student chose to keep two columns at medium widths. */
+/* BEGIN MEDIUM WIDTH RULES */
+@media only screen and (min-width: 768px) and (max-width: 1399px) {
+  .page-wrapper {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 16px;
+    padding: 12px;
+  }
+
+  .page-wrapper > .intro,
+  .page-wrapper > .sidebar .wrapper {
+    gap: 16px;
+  }
+
+  .page-wrapper > header,
+  .page-wrapper > .intro > *,
+  .page-wrapper > .main > *,
+  .page-wrapper > .sidebar .wrapper > * {
+    min-width: 0;
+    gap: 10px;
+    padding: 16px;
+  }
+}
+
+/* BEGIN WIDE SCREEN RULES */
+@media only screen and (min-width: 1400px) {
+  .page-wrapper {
+    max-width: 72rem;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 32px;
+    padding: 24px;
+  }
+
+  .page-wrapper > .intro,
+  .page-wrapper > .sidebar .wrapper {
+    gap: 32px;
+  }
+
+  .page-wrapper > header,
+  .page-wrapper > .intro > *,
+  .page-wrapper > .main > *,
+  .page-wrapper > .sidebar .wrapper > * {
+    min-width: 0;
+    gap: 16px;
+    padding: 24px;
+  }
+}
+/* AI-generated code ends here */

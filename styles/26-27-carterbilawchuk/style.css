@@ -1,0 +1,153 @@
+/**********************************
+Design by: Carter Bilawchuk
+Design name: Underwater
+Portfolio: [your published portfolio URL, when ready]
+License: [choose a license]
+Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+
+* {
+  box-sizing: border-box;
+}
+
+div {
+  /* outline: 1px solid red; */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+
+  background-image: url("assets/water.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: bottom;
+
+  /* backdrop-filter: grayscale(1) brightness(1.5); */
+}
+
+.page-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 0 0px;
+  align-items: start;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  margin-inline: 15%;
+  padding: 24px;
+
+  /* overflow: clip; */
+
+
+  position: relative;
+  isolation: auto;
+
+  /* border-radius: 4px; */
+  /* -webkit-backdrop-filter: blur(20px) saturate(80%) brightness(1.4) contrast(1.05);
+  backdrop-filter: blur(20px) saturate(80%) brightness(1.4) contrast(1.05); */
+
+}
+
+
+
+
+.sidebar {
+  grid-column: 2;
+  grid-row: 1 / span 100;
+  position: sticky;
+  top: 24px;
+  padding: 24px;
+  margin-block: 24px;
+  margin-inline: 24px;
+
+  /* border-radius: 4px; */
+  backdrop-filter: grayscale(1) brightness(1.8);
+  background-color: rgba(204, 205, 199, 0.5);
+  box-shadow: 0px 0px 48px 0px rgba(0, 0, 0, 0.25);
+
+  text-shadow: 0 0 30px white;
+}
+
+
+@keyframes slide-in {
+  0% {
+    transform: translateX(300px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+header,
+.intro,
+main {
+  grid-column: 1;
+  backdrop-filter: grayscale(1) brightness(1.5);
+  background-color: rgba(204, 205, 199, 0.5);
+  /* border-radius: 4px; */
+  margin: 24px;
+  text-shadow: 0 0 30px white;
+  box-shadow: 0px 0px 48px 0px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  font-family: "Google Sans", sans-serif;
+  text-transform: uppercase;
+  font-weight: 700;
+
+  margin-inline: 24px;
+  margin-top: 24px;
+  margin-bottom: 12px;
+  color: white;
+  background-color: #07090f;
+  padding: 0.25em;
+  /* border-radius: 4px; */
+  text-align: center;
+}
+
+h2 {
+  margin-top: 12px;
+  margin-bottom: 24px;
+  color: #07090f;
+  font-family: "Google Sans", sans-serif;
+  font-size: 18px;
+
+  text-align: center;
+}
+
+h3 {
+  margin-inline: 24px;
+  margin-block: 24px;
+  font-family: "Google Sans", sans-serif;
+
+  color: white;
+  background-color: #07090f;
+  padding: 0.25em;
+  /* border-radius: 4px; */
+  text-align: center;
+}
+
+p {
+  color: #07090f;
+  font-family: "Google Sans", sans-serif;
+  font-weight: 400;
+  margin: 24px;
+}
+
+ul {
+  list-style-type: none;
+
+  padding: 0;
+
+  margin: 24px;
+}
+
+a {
+  color: #606051;
+}

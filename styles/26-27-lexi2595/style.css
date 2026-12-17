@@ -1,0 +1,159 @@
+/**********************************
+ * Design by: lexi2595
+ * Design name: Rainbow Wires
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: CC-BY-SA
+ * Acknowledgments/Sources: Alfa Slab One by Google Fonts, images created by me using Google Drawings software
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+* {
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+
+.alfa-slab-one-regular {
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  background: #eef0f2;
+  color: #20242a;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  background-image: url(./assets/Rainbow\ wire\ bg.png);
+  background-size: contain;
+  background-color: #3f444c;
+}
+
+.page-wrapper {
+  max-width: 65vw;
+  margin: auto;
+  padding: 1rem;
+  background: #f2f2f4;
+  margin-bottom: 260px;
+  height: calc(100vh-260px);
+  overflow: scroll;
+}
+
+h1 {
+  font-family: alfa-slab-one-regular;
+  font-size: 60px;
+  font-weight: 1000;
+  text-align: center;
+}
+
+h2 {
+  font-family: alfa-slab-one-regular;
+  font-size: 35px;
+  font-weight: 500;
+}
+
+h3 {
+  font-family: alfa-slab-one-regular;
+  font-size: 35px;
+  font-weight: 500;
+}
+
+div.design-selection h3 {
+  font-family: sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 0.8;
+  text-decoration: underline;
+}
+
+div.design-archives h3 {
+  font-family: sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 0.8;
+  text-decoration: underline;
+}
+
+div.zen-resources h3 {
+  font-family: sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 0.8;
+  text-decoration: underline;
+}
+
+h4 {
+  font-family: alfa-slab-one-regular;
+  font-size: 35px;
+  font-weight: 450;
+}
+
+p {
+  font-size: 16px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+aside {
+  position: fixed;
+  align-items: center;
+  width: 65vw;
+  height: 261px;
+  left: 17.5vw;
+  bottom: 0;
+  max-height: 100vh;
+  overflow-y: auto;
+  background-color: #f2f2f6;
+  border-top: 2px solid #20242a;
+  border-bottom: 0px;
+  border-left: 0px;
+  border-right: 0px; 
+}
+
+aside .wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+nav ul {
+  padding: 0;
+  list-style: none;
+}
+
+div.zen-resources ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: #edf1f3;
+  background-color: rgb(63, 64, 68);
+  text-decoration: overline underline;
+  border: 1px solid #0c0d0f;
+}
+
+a:hover {
+  background-color: #070708;
+  text-decoration: overline underline;
+}
+
+div.page-wrapper h1::after {
+  content: " ";
+  display: block;
+  width: 63vw;
+  height: 200px;
+  margin-inline: auto;
+  margin-top: -20px;
+  margin-bottom: -40px;
+  background-size: cover;
+  background-position: center;
+  background-image: url(./assets/RW\ Banner.png)
+}
+
+/* Design the layout and all three sidebar menus yourself. */

@@ -1,0 +1,186 @@
+/**********************************
+ * Design by: sricreate67
+ * Design name: f1 themed
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources:
+ * - Image: Firefly_RemoveBackground.png - student-supplied asset.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. I asked to add the firefly
+ *   image to the intro. Help received: moving the asset and correcting
+ *   the CSS background-image declaration.
+ *   My changes/checks: not checked yet; save and preview at port 5500.
+ * - AI: Copilot SDK in VS Code, 2026-12-07. I asked to fix incorrect CSS.
+ *   Help received: removal of placeholder font rules and correction of
+ *   the page-wrapper selector. Asset and CSS URLs were checked by the
+ *   preview server; visual appearance is pending student review.
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap");
+
+body,
+.merriweather {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+body {
+  margin: 0;
+  background: #101114;
+  color: #f4f4f4;
+  line-height: 1.7;
+}
+
+.page-wrapper {
+  position: relative;
+  max-width: 72rem;
+  margin: 1.5rem auto;
+  padding: 2rem;
+  border-top: 0.45rem solid #e10600;
+  background: #191a1f;
+  color: #f4f4f4;
+  box-shadow: 0 1rem 3rem #0008;
+}
+
+.page-wrapper::before {
+  position: absolute;
+  top: -0.45rem;
+  left: -30%;
+  width: 24%;
+  height: 0.45rem;
+  background: #191a1f;
+  content: "";
+  animation: starting-light 1.3s ease-out 1;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #cd1c1c;
+  line-height: 1.2;
+}
+
+h1 {
+  margin-top: 0.5rem;
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  animation: title-arrives 0.7s ease-out both;
+}
+
+h2 {
+  padding-left: 0.8rem;
+  border-left: 0.3rem solid #e10600;
+}
+
+#zen-summary,
+#zen-preamble,
+#zen-explanation,
+#zen-participation,
+#zen-benefits,
+#zen-requirements {
+  padding: 0.5rem 0 1rem;
+  border-bottom: 1px solid #383a42;
+}
+
+.sidebar .wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+#design-selection,
+#design-archives,
+#zen-resources {
+  padding: 1rem;
+  border: 1px solid #393b43;
+  border-top: 0.25rem solid #e10600;
+  border-radius: 0.35rem;
+  background: #23252c;
+}
+
+#zen-resources {
+  grid-column: 1 / -1;
+}
+
+.sidebar h3 {
+  margin-top: 0;
+  color: #fff;
+}
+
+a {
+  color: #ff5b55;
+}
+
+a:focus-visible {
+  outline: 3px solid #ff5b55;
+  outline-offset: 3px;
+}
+
+#design-selection,
+#design-archives,
+#zen-resources {
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+#design-selection:hover,
+#design-archives:hover,
+#zen-resources:hover {
+  transform: translateY(-3px);
+  border-color: #ff5b55;
+}
+
+@keyframes starting-light {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(560%);
+  }
+}
+
+@keyframes title-arrives {
+  from {
+    opacity: 0;
+    transform: translateY(0.6rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.intro {
+  position: relative;
+  min-height: 25rem;
+  isolation: isolate;
+}
+
+.intro::after {
+  position: absolute;
+  top: 2.5rem;
+  right: 0;
+  z-index: -1;
+  width: 25rem;
+  height: 23rem;
+  /* AI-generated code starts here - tool: Copilot SDK in VS Code
+     Student prompt: "add the firefly image here" */
+  background-image: url("assets/Firefly_RemoveBackground.png");
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: 100% 115%;
+  content: "";
+  /* AI-generated code ends here */
+}
+
+#zen-summary,
+#zen-preamble {
+  max-width: calc(100% - 26rem);
+}
+/* Design the layout and all three sidebar menus yourself. */

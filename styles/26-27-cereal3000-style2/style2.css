@@ -1,0 +1,92 @@
+/**********************************
+ * Design by: cereal3000
+ * Design name: ⇅⇅⇅⇅
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+aside ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+aside li::before {
+  content: "⇨";
+}
+
+body {
+  margin: 0;
+  background: #e7efe7;
+  color: #20242a;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  background-image: url(./assets/arrows.svg);
+  background-attachment: fixed;
+  background-size: 75% auto;
+  --menu-height: 250px;
+
+}
+
+.page-wrapper {
+  max-width: 60rem;
+  margin: auto;
+  padding: 1rem;
+  background: hsla(0, 0%, 100%, 0.75);
+  margin-top: calc(var(--menu-height) + 18px);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+a {
+  color: #000000;
+  font-size: 15px;
+  text-decoration: none;
+  line-height: 15px;
+  font-weight: bolder;
+  display: inline-block;
+
+}
+
+aside li a {
+  transition: transform 0.5s ease-in-out;
+  font-family: "Aldrich", sans-serif;
+}
+
+aside li:hover a {
+  transform: rotateX(180deg);
+}
+
+a:focus-visible {
+  outline: 3px solid #00ffea;
+  background-color: #00ffea;
+}
+
+aside {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.85);
+  width: 100%;
+  padding-bottom: 20px;
+}
+
+aside .wrapper {
+  height: var(--menu-height);
+  display: flex;
+  justify-content: space-evenly;
+  overflow-y: auto;
+}
+
+/* Design the layout and all three sidebar menus yourself. */

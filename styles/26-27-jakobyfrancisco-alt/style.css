@@ -1,0 +1,148 @@
+/*
+ * Design by: jakobyfrancisco-alt
+ * Design name: Zen Garden
+ */
+/**********************************
+ * Design by: [your GitHub username]
+ * Design name: [your design name]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ * - AI: Copilot SDK in VS Code, 2026-12-07. I asked for the attached CSS problem to be fixed.
+ *   Help received: syntax corrections and a mobile spacing example.
+ *   My changes/checks: verification is pending.
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt: "Fix the attached problem." */
+body {
+  margin: 0;
+  background: linear-gradient(180deg,
+      #160d32 0%,
+      #48205c 40%,
+      #b93678 75%,
+      #ff914d 100%);
+  margin: 0;
+  min-height: 100vh;
+  line-height: 1.7;
+  background-attachment: fixed;
+  color: #fff0d5;
+  font-family: arial, sans-serif;
+}
+
+.page-wrapper {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: rgba(22, 13, 50, 0.75);
+  border: 1px solid #ff4fa3;
+  box-shadow: 0 0 25px rgba(255, 79, 163, 0.2);
+
+}
+
+h1 {
+  color: #ff4fa3;
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0 #ff914d, 0 0 15px #ff4fa3;
+}
+
+h2,
+h3,
+h4 {
+  color: #00d9d0;
+  text-transform: uppercase;
+}
+
+a {
+  color: #ff4fa3;
+}
+
+a:hover {
+  color: #00d9d0;
+  text-shadow: 0 2px 0 #48205c;
+}
+
+a:focus-visible {
+  outline: 3px solid #ff914d;
+}
+
+@media(max-width: 600px) {
+  .page-wrapper {
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+
+.page-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 30px;
+}
+
+header {
+  grid-column: 1 / -1;
+}
+
+.intro,
+.main {
+  grid-column: 1;
+}
+
+.sidebar {
+  grid-column: 2;
+  grid-row: 2/4;
+}
+
+.sidebar>.wrapper>div {
+  background: rgba(22, 13, 50, 0.9);
+  border: 1px solid #ff4fa3;
+  padding: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 0 12px rgba(255, 79, 163, 0.25);
+}
+
+.sidebar h3 {
+  color: #00d9d0;
+  text-transform: uppercase;
+  border-bottom: 2px solid #ff4fa3;
+  padding-bottom: 10px;
+}
+
+.sidebar a {
+  display: inline-block;
+  color: #ff4fa3;
+  text-decoration: none;
+  padding: 5px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #00d9d0;
+  text-shadow: 0 0 10px 0 #00d9d0;
+}
+
+body {
+  background-image: url("assets/palms.png");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+.sidebar a {
+  display: inline-block;
+  padding: 8px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover {
+  background-color: hsl(178, 100%, 43%);
+  color: #160d32;
+  box-shadow: 0 0 15px #00d9d0;
+  transform: translatex(5px);
+}

@@ -1,0 +1,150 @@
+/*
+ * Design by: pixel-infinitum22
+ * Design name: Zen Garden
+ */
+/**********************************
+ * Design by: [your GitHub username]
+ * Design name: [your design name]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: rgb(23, 24, 26);
+  color: #80899a;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.page-wrapper {
+  max-width: 100rem;
+  margin: auto;
+  padding: 1rem;
+  background: rgb(57, 58, 60);
+}
+
+title {}
+
+h1,
+h2,
+h3,
+h4 {
+  font-size: 15pt;
+  text-align: center;
+
+}
+
+p {
+  text-align: center;
+  font-size: 10pt;
+  margin-block-end: 20px;
+}
+
+ul {
+  font-size: 8pt;
+
+}
+
+a {
+  color: #600303;
+}
+
+a:focus-visible {
+  outline: 3px solid #6a2b07;
+  outline-offset: 3px;
+}
+
+/* Design the layout and all three sidebar menus yourself. */
+section.intro {
+  content: "";
+  width: 1890px;
+  height: 675px;
+  display: block;
+  background-image: url("./Dark\ Sci-Fi\ Conveyor\ Belt.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: translateX(-155px);
+}
+
+div.explanation,
+div.participation {
+  content: "";
+  width: 1890px;
+  height: 675px;
+  display: block;
+  background-image: url("./Dark\ Sci-Fi\ Conveyor\ Belt.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: translateX(-155px);
+}
+
+div.requirements {
+  content: "";
+  width: 1890px;
+  height: 675px;
+  display: block;
+  background-image: url("./Dark\ Sci-Fi\ Conveyor\ Belt.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: translateX(-155px);
+}
+
+nav {
+  content: "";
+  width: 1890px;
+  height: 675px;
+  display: block;
+  background-image: url("./Dark\ Sci-Fi\ Conveyor\ Belt.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: translateX(-155px);
+}
+
+section {
+  max-height: 675px;
+  margin-bottom: -50px;
+}
+
+.zen-recourses {
+  content: "";
+  width: 1890px;
+  height: 675px;
+  display: block;
+  background-image: url("./Dark\ Sci-Fi\ Conveyor\ Belt.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: translateX(-155px);
+}
+
+content {}
+
+section.intro>* {
+  /* 170em just moves it off the screen */
+  transform: translateX(-150em);
+  animation-name: scroll-through;
+  animation-direction: alternate;
+  animation-timeline: scroll(block nearest);
+}
+
+@keyframes scroll-through {
+  0% {
+    transform: translateX(-120em);
+  }
+
+  12% {
+    transform: translateX(120em);
+  }
+}
+
+section.explanation>* {
+  transform: translateX(-150em);
+  animation-name: scroll-through;
+  animation-direction: alternate;
+  animation-timeline: scroll(block nearest);
+}

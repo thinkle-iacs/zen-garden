@@ -1,0 +1,108 @@
+/*
+ * Design by: paulstrain-a11y
+ * Design name: Zen Garden
+ */
+/* Acknowledgments/Sources:
+ * - AI: Microsoft 365 Copilot, 2026-12-04.
+ *   Request: Change the font color of all text to white.
+ *   Help received: Suggested using `color: white;` on the body element and identified an invalid color value.
+ *   My changes/checks: Verification pending.
+ *
+ * - AI: Microsoft 365 Copilot, 2026-11-30.
+ *   Request: Generate a space-themed background image with stars and nebulae
+ *   for use in a CSS Zen Garden design.
+ *   Help received: AI-generated background image concept and artwork.
+ *   My changes/checks: Verification pending.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Patua+One&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+  background-image: url("./assets/Spacebackground.png");
+  color: white;
+  font-family: "Patua One";
+  line-height: 1.6;
+
+}
+
+.page-wrapper {
+  max-width: 60rem;
+  margin: auto;
+  padding: 1rem;
+
+}
+
+h1 {
+  font-size: 89px;
+}
+
+h1 {
+
+  position: relative;
+
+  isolation: isolate;
+
+}
+
+
+
+h1::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: -40px -20px;
+
+  background: url("assets/Spaceship.png") no-repeat center / contain;
+
+  z-index: -1;
+
+}
+
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+a {
+  color: #174c82;
+}
+
+a:focus-visible {
+  outline: 3px solid #b54708;
+  outline-offset: 3px;
+}
+
+/* Design the layout and all three sidebar menus yourself. */
+/* Acknowledgments/Sources:
+ * - AI: Microsoft 365 Copilot, 2026-11-30.
+ *   Request: Generate a space-themed background image with stars and nebulae
+ *   for use in a CSS Zen Garden design.
+ *   Help received: AI-generated background image concept and artwork.
+ *   My changes/checks: Verification pending.
+ */
+p,
+
+h2,
+
+h3,
+
+h4,
+
+ul,
+
+ol {
+
+  max-width: 700px;
+
+  margin-left: auto;
+
+  margin-right: auto;
+
+}

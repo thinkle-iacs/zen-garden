@@ -1,0 +1,48 @@
+/**********************************
+ * Design by: [zeynathegoat]
+ * Design name: [Paradise]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+* { box-sizing: border-box; }
+body { margin: 0; background: #edf0f2; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
+.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
+h1, h2, h3, h4 { line-height: 1.2; }
+a { color: #174c82; }
+a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
+/* Design the layout and all three sidebar menus yourself. */
+/* Acknowledgments/Sources:
+ * - AI: EcoGPT, December 3, 2026. I asked for a CSS-drawn straw umbrella
+ *   based on a Turks and Caicos beach photo I found.
+ *   Help received: a palette sampled from my reference photo, a warning that
+ *   the Booking.com image is copyrighted and should not be hotlinked, and a
+ *   header::after example using border-radius and repeating-conic-gradient.
+ *   My changes/checks: not checked yet.
+ * - Reference photo (not used in the design, colors sampled only):
+ *   Booking.com listing for Villa Oceana Beachfront Home, Provinciates,
+ *   Turks & Caicos. Copyright Booking.com / the property.
+ */
+ header {
+   position: relative;
+ }
+
+ /* umbrella is measured from here */
+ /* AI-generated code starts here — tool: EcoGPT Student prompt: "css shape" umbrella like a Turks and Caicos beach photo. */
+/* ...the header::after block above... */
+/* AI-generated code ends here */
+ header::after {
+   content: "";
+   position: absolute;
+   top: 0;
+   right: 2rem;
+   width: 14rem;
+   height: 7rem;
+   /* half the width = a half circle */
+   border-radius: 50% 50% 0 0;
+   /* rounds only the top corners */
+   background: repeating-conic-gradient(from 90deg at 50% 100%,
+       #b08d57 0deg 12deg,
+       #8a6a3f 12deg 24deg);
+ }

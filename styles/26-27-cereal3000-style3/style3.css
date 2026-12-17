@@ -1,0 +1,52 @@
+/*
+ * Design by: cereal3000
+ * Design name: Zen Garden, Design 3
+ */
+/**********************************
+ * Design by: [your GitHub username]
+ * Design name: [your design name]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: [choose a license]
+ * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-image: url(./assets/night2.png);
+  background-attachment: fixed;
+  background-size: auto 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  background-color: rgb(13,13,13);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.page-wrapper {
+  max-width: 60rem;
+  margin: auto;
+  padding: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+}
+
+a {
+  color: #174c82;
+}
+
+a:focus-visible {
+  outline: 3px solid #b54708;
+  outline-offset: 3px;
+}
+
+/* Design the layout and all three sidebar menus yourself. */

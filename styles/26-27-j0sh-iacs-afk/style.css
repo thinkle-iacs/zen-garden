@@ -1,0 +1,213 @@
+/**********************************
+ * Design by: [j0sh-iacs-afk]
+ * Design name: [Newmoon Island]
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: All Rights Reserved
+ * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ * - AI: Copilot SDK in VS Code, 2026-12-07. 
+ *   Help received: CSS pseudo-element pixel-art and positioning example.
+ *   My changes/checks: not checked yet.
+ **********************************/
+/* Starter CSS: replace these choices with your own design. */
+* { box-sizing: border-box; }
+body { margin: 0; background: #edf0f2; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
+.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
+h1, h2, h3, h4 { line-height: 1.2; }
+a { color: #174c82; }
+a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
+
+
+aside.sidebar {
+  position: fixed;
+  right: 0;
+  top: 0;
+  max-height: 100vh;
+  overflow-y: auto;
+  max-width: 220px;
+}
+
+.page-wrapper {
+  margin-right: 240px;
+}
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #07111d;
+  color: #e4eaf2;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+
+  animation: nightPulse 8s ease-in-out infinite alternate;
+}
+
+.page-wrapper {
+  max-width: 60rem;
+  margin: auto;
+  margin-right: 240px;
+  padding: 1rem;
+
+  background: rgba(8, 19, 34, 0.92);
+  border: 1px solid #263b59;
+
+  animation: gardenGlow 5s ease-in-out infinite alternate;
+}
+
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.2;
+  color: #9dbdff;
+  text-shadow: 0 0 10px rgba(65, 110, 255, 0.4);
+}
+
+
+a {
+  color: #78caff;
+}
+
+a:focus-visible {
+  outline: 3px solid #ff334f;
+  outline-offset: 3px;
+}
+
+
+aside.sidebar {
+  position: fixed;
+  right: 0;
+  top: 0;
+  max-height: 100vh;
+  overflow-y: auto;
+  max-width: 220px;
+
+  background: #101d32;
+  border-left: 2px solid #34527c;
+  padding: 12px;
+}
+
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(ellipse at 50% 35%,
+      rgba(40, 70, 150, 0.35),
+      transparent 55%);
+
+  animation: mistMove 7s ease-in-out infinite alternate;
+}
+
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+
+  background:
+    radial-gradient(circle at 50% 35%,
+      rgba(190, 0, 35, 0.12),
+      transparent 30%);
+
+  animation: redPulse 3s ease-in-out infinite alternate;
+}
+
+
+@keyframes nightPulse {
+  from {
+    background-color: #07111d;
+  }
+
+  to {
+    background-color: #101b32;
+  }
+}
+
+
+@keyframes gardenGlow {
+  from {
+    box-shadow: 0 0 10px rgba(35, 70, 150, 0.2);
+  }
+
+  to {
+    box-shadow: 0 0 25px rgba(50, 100, 220, 0.4);
+  }
+}
+
+@keyframes mistMove {
+  from {
+    transform: translateX(-12px);
+    opacity: 0.4;
+  }
+
+  to {
+    transform: translateX(12px);
+    opacity: 0.9;
+  }
+}
+
+
+@keyframes redPulse {
+  from {
+    opacity: 0.2;
+  }
+
+  to {
+    opacity: 0.8;
+  }
+}
+
+
+img {
+  image-rendering: pixelated;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+}
+
+
+body {
+  margin: 0;
+  background-image: url("Screenshot.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: #e4eaf2;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+body {
+  image-rendering: pixelated;
+}
+
+.page-wrapper {
+  background: rgba(5, 12, 28, 0.50);
+}
+
+/* Gallery import: the starter font file is absent. The declared fallback fonts remain. */
+
+body {
+  font-family: "MyCustomFont", system-ui, sans-serif;
+}

@@ -1,0 +1,113 @@
+/**********************************
+ * Design by: CoderChouinard
+ * Design name: Is That in Reverse?
+ * Portfolio: [your published portfolio URL, when ready]
+ * License: All Rights Reserved
+ * Acknowledgments/Sources: [Google Fonts Black Ops One, Bodoni Moda, and UnifrakturCook, Copilot helped check for finished product, Copilot SDK in VS Code explained heading alignment, reversed heading/paragraph typography, applied body-text styling to the requirements list, aligned the Honors heading, and matched its font to the other subheadings.]
+ **********************************/
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=UnifrakturCook:wght@700&display=swap');
+
+/* Starter CSS: replace these choices with your own design. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #181018;
+  color: #DFDBD5;
+  line-height: 3.2;
+}
+
+.page-wrapper header {
+  Font-family: "Black Ops One", cursive;
+
+}
+
+.page-wrapper {
+  max-width: 60rem;
+  margin: auto;
+  padding: 1rem;
+  background: #2b2b2b;
+  font-family: "Bodoni Moda", sans-serif;
+  float: right;
+}
+
+
+.page-wrapper h3,
+.page-wrapper h4 {
+  font-family: "UnifrakturCook", cursive;
+}
+
+
+
+h1,
+h2,
+h3,
+h4 {
+  text-align: right;
+}
+
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 2.4;
+}
+
+/* AI-generated code starts here — tool: Copilot SDK in VS Code
+   Student prompt summary: Reverse heading/body typography, including the Honors list. */
+h1,
+h2,
+h3,
+h4 {
+  font-size: 1em;
+  font-weight: 400;
+}
+
+p,
+#zen-requirements li {
+  font-size: 1.5em;
+  font-weight: 700;
+}
+/* AI-generated code ends here */
+
+
+
+a {
+  color: #E8B37D;
+  font: none;
+  text-decoration: none;
+  transition: color 0.3, background-size 0.3s ease-in-out;
+}
+
+
+a:focus-visible {
+  outline: 3px solid #b54708;
+  outline-offset: 3px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 5px;
+  left: 10px;
+  background-color: rgb(79, 79, 79);
+  padding: 13px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-radius: 3px;
+  font-size: 16px;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+@media (max-width: 1268px) {
+  .sidebar {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+/* Design the layout and all three sidebar menus yourself. */
