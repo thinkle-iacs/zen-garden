@@ -743,7 +743,8 @@ const styles = [
     "name": "Vice Architech",
     "path": "26-27-adamtiacs-style2/style2.css",
     "designer": "adamtiacs",
-    "fileName": "style2.css"
+    "fileName": "style2.css",
+    "highlight": true
   },
   {
     "name": "Minimalistic Vice",
@@ -785,7 +786,8 @@ const styles = [
     "name": "⇅⇅⇅⇅",
     "path": "26-27-cereal3000-style2/style2.css",
     "designer": "cereal3000",
-    "fileName": "style2.css"
+    "fileName": "style2.css",
+    "highlight": true
   },
   {
     "name": "Zen Garden, Design 3",
@@ -827,7 +829,8 @@ const styles = [
     "name": "Newmoon Island",
     "path": "26-27-j0sh-iacs-afk/style.css",
     "designer": "j0sh-iacs-afk",
-    "fileName": "style.css"
+    "fileName": "style.css",
+    "highlight": true
   },
   {
     "name": "Zen Garden",
@@ -857,7 +860,8 @@ const styles = [
     "name": "Zen Garden",
     "path": "26-27-pintoxtrades/style.css",
     "designer": "pintoxtrades",
-    "fileName": "style.css"
+    "fileName": "style.css",
+    "highlight": true
   },
   {
     "name": "Zen Garden",
