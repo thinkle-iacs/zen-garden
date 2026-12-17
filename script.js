@@ -10,7 +10,6 @@ class StyleSelector {
     this.path = `styles/${style.path}`;
     this.designer = style.designer;
     this.portfolio = style.portfolio;
-    this.portfolioSource = style.portfolioSource;
     this.highlight = style.highlight;
     this.buildElement();
   }
@@ -29,9 +28,7 @@ class StyleSelector {
       authorLink.href = this.portfolio;
       authorLink.target = "_blank";
       authorLink.rel = "noopener noreferrer";
-      authorLink.textContent = this.portfolioSource
-        ? `${this.designer} (portfolio source)`
-        : this.designer;
+      authorLink.textContent = this.designer;
       this.li.append(authorLink);
     } else {
       this.li.append(this.designer);
